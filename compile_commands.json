@@ -1,0 +1,12 @@
+[
+  {
+    "directory": "C:/Users/timca/code/autoscreen2",
+    "command": "zig cc src/main.c src/state.c src/io.c src/sdl_render.c -I./SDL3/include -I./SDL3_ttf/include -I./SDL3_image/include ./SDL3/lib/libSDL3.dll.a ./SDL3/lib/libSDL3_ttf.dll.a ./SDL3/lib/libSDL3_image.dll.a -lgdi32 -luser32 -o bin/autoscreen.exe",
+    "file": "src/main.c"
+  },
+  {
+    "directory": "C:/Users/timca/code/autoscreen2",
+    "command": "zig cc src/clay_sdl_img_test.c src/sdl_render.c -I./SDL3/include -I./SDL3_ttf/include -I./SDL3_image/include ./SDL3/lib/libSDL3.dll.a ./SDL3/lib/libSDL3_ttf.dll.a ./SDL3/lib/libSDL3_image.dll.a -lgdi32 -luser32 -o bin/clay_img_test.exe",
+    "file": "src/clay_sdl_img_test.c"
+  }
+]
